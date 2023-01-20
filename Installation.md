@@ -1,4 +1,4 @@
-### Gradle:
+### Gradle
 Add this project to your build path using Gradle with JitPack as represented below.
 ```
 repositories {
@@ -11,7 +11,7 @@ dependencies {
 }
 ```
 
-### Maven:
+### Maven
 You can also use Maven with JitPack as seen below.
 ```
 <repositories>
