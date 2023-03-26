@@ -1,6 +1,7 @@
 Select one of build systems you want to use with this library. We recommend using Gradle, but Maven is supported too.<br>
 Then you can continue to next page.
 <details><summary>Gradle</summary>
+
 Add this project to your build path using Gradle with JitPack as represented below.
 ```
 repositories {
@@ -15,6 +16,7 @@ dependencies {
 </details>
 
 <details><summary>Maven</summary>
+
 You can also use Maven with JitPack as seen below.
 ```
 <repositories>
