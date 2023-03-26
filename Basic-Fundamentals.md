@@ -1,5 +1,7 @@
-Welcome! We're glad that you're interested in using Containr!<br>
-This page will teach you the basic concepts you will need when working with the library.
+## Welcome! We're glad that you're interested in using Containr!<br>
+
+This page will teach you the basic **concepts** you will need when working with the library.<br>
+You will also find small snipets of code on this page, but please rather head to **next page** for **real use of the library**.
 
 ### Element
 An element is just a representation of object that can be clicked in the GUI.<br>
