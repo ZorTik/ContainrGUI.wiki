@@ -88,4 +88,4 @@ gui.moveAllByY(-1, OurContainerType.class); // Class is a filter, null moves all
 
 #### Interesting, right?
 Let's dig deeper and learn how to use the library!<br>
-[Creating static GUI](https://github.com/ZorTik/ContainrGUI/wiki/Creating-static-GUI)
+[Preparing the library](https://github.com/ZorTik/ContainrGUI/wiki/Preparing-the-library)
