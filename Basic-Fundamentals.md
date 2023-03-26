@@ -57,5 +57,5 @@ This is the result:
 ![image](https://user-images.githubusercontent.com/67344817/227802801-e00bb467-847b-41db-87da-cf7f22e62059.png)
 
 #### Interesting, right?
-Let's dig deeper and learn how to use the library!
+Let's dig deeper and learn how to use the library!<br>
 [Creating static GUI](https://github.com/ZorTik/ContainrGUI/wiki/Creating-static-GUI)
