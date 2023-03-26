@@ -77,6 +77,12 @@ Now, let's move whole **orange container** with grass elements **one slot to the
 This is the result:
 
 ![image](https://user-images.githubusercontent.com/67344817/227802801-e00bb467-847b-41db-87da-cf7f22e62059.png)
+<details><summary>Code</summary>
+
+```java
+container.moveAllByY(-1, null);
+```
+</details>
 
 #### Interesting, right?
 Let's dig deeper and learn how to use the library!<br>
