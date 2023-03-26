@@ -11,3 +11,6 @@ public void onEnable() {
     Containr.init(this);
 }
 ```
+
+#### Let's make a real GUI!
+[Creating static GUI](https://github.com/ZorTik/ContainrGUI/wiki/Creating-static-GUI)
