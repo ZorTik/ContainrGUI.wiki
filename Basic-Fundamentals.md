@@ -34,18 +34,40 @@ The best representation of a container is GUI itself, as shown below:
 Now, let's append a **2x2** container to our menu. Remember? GUI is also a container.
 
 ![image](https://user-images.githubusercontent.com/67344817/227801739-6c0f579f-0f4e-4738-9b09-c48fba859e0f.png)
+<details><summary>Code</summary>
+
+```java
+gui.appendElement(element);
+gui.appendContainer(container);
+```
+</details>
 
 Now, let's append a 3 elements rendering grass to our 2x2 container.<br>
 As you can see, the elements has been added to the container and kept their position in the inner container.
 Also, the container has been aligned next to the one element we have here. **We removed the empty element.**
 
 ![image](https://user-images.githubusercontent.com/67344817/227801919-69b6174b-22d1-4ad1-9bbd-ae1a264ecaa9.png)
+<details><summary>Code</summary>
+
+```java
+for(int i = 0; i < 3; i++) {
+    container.appendElement(element);
+}
+```
+</details>
 
 Now, let's add a **3x3** container and set a **compass element** to **index 7** of the container.
 Also, we can set another **1x2** container to index 2.
 > Indexes are counted relatively to the container where the element is in.
 
 ![image](https://user-images.githubusercontent.com/67344817/227802620-bf5d058a-0add-494f-b02e-9d4f3912abee.png)
+<details><summary>Code</summary>
+
+```java
+gui.appendContainer(container);
+container.setElement(7, element);
+```
+</details>
 
 And this is the result:
 
