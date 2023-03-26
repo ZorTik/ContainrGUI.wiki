@@ -42,6 +42,20 @@ Also, the container has been aligned next to the one element we have here. **We 
 ![image](https://user-images.githubusercontent.com/67344817/227801919-69b6174b-22d1-4ad1-9bbd-ae1a264ecaa9.png)
 
 Now, let's add a **3x3** container and set a **compass element** to **index 7** of the container.
+Also, we can set another **1x2** container to index 2.
 > Indexes are counted relatively to the container where the element is in.
 
-![image](https://user-images.githubusercontent.com/67344817/227802348-264a4f33-012f-457f-971d-23eae1abe129.png)
+![image](https://user-images.githubusercontent.com/67344817/227802620-bf5d058a-0add-494f-b02e-9d4f3912abee.png)
+
+And this is the result:
+
+![image](https://user-images.githubusercontent.com/67344817/227802652-8fd8403d-d19a-4fd5-aa81-63da96af89e4.png)
+
+Now, let's move whole **orange container** with grass elements **one slot to the bottom**. **It moves all it's content too!**<br>
+This is the result:
+
+![image](https://user-images.githubusercontent.com/67344817/227802801-e00bb467-847b-41db-87da-cf7f22e62059.png)
+
+#### Interesting, right?
+Let's dig deeper and learn how to use the library!
+
