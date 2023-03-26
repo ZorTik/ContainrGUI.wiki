@@ -86,6 +86,11 @@ gui.moveAllByY(-1, OurContainerType.class); // Class is a filter, null moves all
 ```
 </details>
 
+If we use **paged container** and switch to next page, it becomes **empty**.<br>
+That's allright, because the content has been moved outside of the view!
+
+![image](https://user-images.githubusercontent.com/67344817/227804300-506f8342-16f5-44ab-81d1-8174df2e1167.png)
+
 #### Interesting, right?
 Let's dig deeper and learn how to use the library!<br>
 [Preparing the library](https://github.com/ZorTik/ContainrGUI/wiki/Preparing-the-library)
