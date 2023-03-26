@@ -34,3 +34,5 @@ You can also use Maven with JitPack as seen below.
 </dependency>
 ```
 </details>
+
+[Next Page: Basic Fundamentals](https://github.com/ZorTik/ContainrGUI/wiki/Basic-Fundamentals)
