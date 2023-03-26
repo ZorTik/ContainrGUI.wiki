@@ -80,7 +80,7 @@ This is the result:
 <details><summary>Code</summary>
 
 ```java
-container.moveAllByY(-1, null);
+gui.moveAllByY(-1, OurContainerType.class); // Class is a filter, null moves all content.
 ```
 </details>
 
