@@ -58,4 +58,4 @@ This is the result:
 
 #### Interesting, right?
 Let's dig deeper and learn how to use the library!
-
+[Creating static GUI](https://github.com/ZorTik/ContainrGUI/wiki/Creating-static-GUI)
