@@ -37,7 +37,8 @@ public class MyAwesomeGUI extends GUI {
 ```
 
 ## Building content
-As said before, we use the build or prepare function to assign our GUI content, so let's cover some basics here.
+As said before, we use the build or prepare function to assign our GUI content, so let's cover some basics here.<br>
+Learning by examples is the best, right?
 
 ### Assigning element statically to index
 ```java
