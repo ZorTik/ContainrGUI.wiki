@@ -1,6 +1,11 @@
 ## Creating a GUI
-There are several ways to create a GUI, but I'll cover the basic ones here.<br>
-Just select the way which fits your project structure best.
+**We will prefer Functional structure here, but feel free to do the same with OOP instances:**<br>
+★ GUI, AnimatedGUI<br>
+★ StaticContainer<br>
+★ PagedContainer<br>
+★ Element, AnimatedElement, ...<br>
+
+You can find all the component classes in the library code.
 
 ### Functional way ➀
 The most recent way of doing this is by component builders using Component class.
