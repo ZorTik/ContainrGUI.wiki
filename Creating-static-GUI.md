@@ -65,6 +65,58 @@ GUI gui = Component.gui()
     .rows(6)
     .prepare((gui, player) -> {
         // Assign components
+        gui.setContainer(9, Component.staticContainer()
+            .size(6, 1) // Width, height of a container
+            .init(container -> {
+                 // Assign components to container
+                 Element spacerElement = Component.element(Items.blank(Material.BLACK_STAINED_GLASS_PANE)).build();
+                 container.fillElement(spacerElement);
+            })
+            .build());
+    })
+    .build();
+```
+
+### Assigning paginated container
+```java
+GUI gui = Component.gui()
+    .title("My cute GUI")
+    .rows(6)
+    .prepare((gui, player) -> {
+        // Assign components
+        PagedContainer serversContainer = Component.pagedContainer()
+            .size(6, 2)
+            .init(container -> {
+                  names.forEach(serverName -> {
+                      container.appendElement(Component.element()
+                          .click(info -> {
+                              // TODO: Join player to a server
+                          })
+                          .item(new ItemBuilder()
+                              .withType(Material.PAPER)
+                               .withName("§a§l" + serverName)
+                               .withLore()
+                               .blank()
+                               .line("§7Click to join the server!")
+                               .and().build())
+                          .build());
+                  });
+            })
+            .build();
+        gui.setContainer(18, serversContainer);
+        gui.setElement(48, new PagingArrowElement(serversContainer, true, "§a§lPrevious page"));
+        gui.setElement(50, new PagingArrowElement(serversContainer, false, "§a§lNext page"));
+    })
+    .build();
+```
+
+### Full server selector example
+```java
+GUI gui = Component.gui()
+    .title("My cute GUI")
+    .rows(6)
+    .prepare((gui, player) -> {
+        // Assign components
         gui.setElement(4, Component.element()
             .click(info -> {
                 Player whoClicked = info.getPlayer();
@@ -81,6 +133,29 @@ GUI gui = Component.gui()
                  container.fillElement(spacerElement);
             })
             .build());
+
+        PagedContainer serversContainer = Component.pagedContainer()
+            .size(6, 2)
+            .init(container -> {
+                  names.forEach(serverName -> {
+                      container.appendElement(Component.element()
+                          .click(info -> {
+                              // TODO: Join player to a server
+                          })
+                          .item(new ItemBuilder()
+                              .withType(Material.PAPER)
+                               .withName("§a§l" + serverName)
+                               .withLore()
+                               .blank()
+                               .line("§7Click to join the server!")
+                               .and().build())
+                          .build());
+                  });
+            })
+            .build();
+        gui.setContainer(18, serversContainer);
+        gui.setElement(48, new PagingArrowElement(serversContainer, true, "§a§lPrevious page"));
+        gui.setElement(50, new PagingArrowElement(serversContainer, false, "§a§lNext page"));
     })
     .build();
 ```
