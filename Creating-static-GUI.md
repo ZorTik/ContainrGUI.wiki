@@ -35,3 +35,17 @@ public class MyAwesomeGUI extends GUI {
     }
 }
 ```
+
+## Building content
+As said before, we use the build or prepare function to assign our GUI content, so let's cover some basics here.
+
+### Assigning static element to an index
+```java
+GUI gui = Component.gui()
+    .title("My cute GUI")
+    .rows(6)
+    .prepare((gui, player) -> {
+        gui.setElement(4, Comp)
+    })
+    .build();
+```
