@@ -87,6 +87,7 @@ GUI gui = Component.gui()
         PagedContainer serversContainer = Component.pagedContainer()
             .size(6, 2)
             .init(container -> {
+                  // Assign container content
                   names.forEach(serverName -> {
                       container.appendElement(Component.element()
                           .click(info -> {
@@ -139,6 +140,7 @@ GUI gui = Component.gui()
         PagedContainer serversContainer = Component.pagedContainer()
             .size(6, 2)
             .init(container -> {
+                  // Assign container content
                   names.forEach(serverName -> {
                       container.appendElement(Component.element()
                           .click(info -> {
