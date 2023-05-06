@@ -111,7 +111,7 @@ GUI gui = Component.gui()
     .build();
 ```
 
-### Manually manipulating containers on click
+### Manually manipulating components on click
 ```java
 GUI gui = Component.gui()
     .title("My cute GUI")
