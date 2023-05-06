@@ -11,4 +11,4 @@ public void onEnable() {
 
 #### Let's make a real GUI!
 We came here for creating GUIs, so let's make one.<br>
-[Creating static GUI](https://github.com/ZorTik/ContainrGUI/wiki/Creating-static-GUI)
+[Creating GUI with Examples](https://github.com/ZorTik/ContainrGUI/wiki/Creating-GUI-with-Examples)
