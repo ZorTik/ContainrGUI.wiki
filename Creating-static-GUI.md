@@ -39,7 +39,7 @@ public class MyAwesomeGUI extends GUI {
 ## Building content
 As said before, we use the build or prepare function to assign our GUI content, so let's cover some basics here.
 
-### Assigning static element to an index
+### Assigning element statically to index
 ```java
 GUI gui = Component.gui()
     .title("My cute GUI")
@@ -53,6 +53,33 @@ GUI gui = Component.gui()
                 whoClicked.closeInventory();
             })
             .item(Items.create(Material.REDSTONE_BLOCK, "§c§lClose GUI"))
+            .build());
+    })
+    .build();
+```
+
+### Assigning static container
+```java
+GUI gui = Component.gui()
+    .title("My cute GUI")
+    .rows(6)
+    .prepare((gui, player) -> {
+        // Assign components
+        gui.setElement(4, Component.element()
+            .click(info -> {
+                Player whoClicked = info.getPlayer();
+                whoClicked.sendMessage("You closed the GUI!");
+                whoClicked.closeInventory();
+            })
+            .item(Items.create(Material.REDSTONE_BLOCK, "§c§lClose GUI"))
+            .build());
+        gui.setContainer(9, Component.staticContainer()
+            .size(6, 1) // Width, height of a container
+            .init(container -> {
+                 // Assign components to container
+                 Element spacerElement = Component.element(Items.blank(Material.BLACK_STAINED_GLASS_PANE)).build();
+                 container.fillElement(spacerElement);
+            })
             .build());
     })
     .build();
