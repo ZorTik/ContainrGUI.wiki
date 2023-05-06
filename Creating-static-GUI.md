@@ -1,1 +1,32 @@
-.
+## Creating a GUI
+There are several ways to create a GUI, but I'll cover the basic ones here.<br>
+Just select the way which fits your project structure best.
+
+### Functional way
+The most recent way of doing this is by component builders using Component class.
+```java
+GUI gui = Component.gui()
+    .title("My cute GUI") // The GUI title
+    .rows(6) // Number of GUI rows
+    .prepare((gui, player) -> { // Code that is executed when the GUI is being built
+        // TODO: GUI init code
+    })
+    .build();
+```
+In the prepare() function, we'll assign our content to the GUI.<br>
+The function is executed **before the GUI is being rendered** to the player, so if we want to make future changes, we need to run **update()** function to **rerender** the content.
+
+### OOP way
+An alternative solution is creating the GUI using OOP interitance.
+```java
+public class MyAwesomeGUI extends GUI {
+    public MyAwesomeGUI() {
+        super("My cute GUI", 6);
+    }
+
+    @Override
+    public void build(Player p) {
+        // TODO: GUI init code
+    }
+}
+```
