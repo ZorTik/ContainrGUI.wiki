@@ -45,7 +45,15 @@ GUI gui = Component.gui()
     .title("My cute GUI")
     .rows(6)
     .prepare((gui, player) -> {
-        gui.setElement(4, Comp)
+        // Assign components
+        gui.setElement(4, Component.element()
+            .click(info -> {
+                Player whoClicked = info.getPlayer();
+                whoClicked.sendMessage("You closed the GUI!");
+                whoClicked.closeInventory();
+            })
+            .item(Items.create(Material.REDSTONE_BLOCK, "§c§lClose GUI"))
+            .build());
     })
     .build();
 ```
