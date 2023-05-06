@@ -111,6 +111,45 @@ GUI gui = Component.gui()
     .build();
 ```
 
+### Manually manipulating containers on click
+```java
+GUI gui = Component.gui()
+    .title("My cute GUI")
+    .rows(6)
+    .prepare((gui, player) -> {
+        // Assign components
+        PagedContainer serversContainer = Component.pagedContainer()
+            .size(6, 2)
+            .init(container -> {
+                  // Assign container content
+                  names.forEach(serverName -> {
+                      container.appendElement(Component.element()
+                          .click(info -> {
+                              // TODO: Join player to a server
+                          })
+                          .item(new ItemBuilder()
+                              .withType(Material.PAPER)
+                              .withName("§a§l" + serverName)
+                              .withLore()
+                              .blank()
+                              .line("§7Click to join the server!")
+                              .and().build())
+                          .build());
+                  });
+            })
+            .build();
+        gui.setContainer(18, serversContainer);
+        gui.setElement(50, Component.element()
+            .click(info -> { // On click change page manually
+                serversContainer.nextPage();
+                gui.update(info.getPlayer()); // !!! Rerender GUI after changes
+            })
+            .item(Items.create(Material.ARROW, "§a§lNext page"))
+            .build());
+    })
+    .build();
+```
+
 ### Full server selector example
 ```java
 List<String> names = new ArrayList<>();
