@@ -10,7 +10,7 @@ repositories {
 ```
 ```
 dependencies {
-	implementation 'com.github.ZorTik:ContainrGUI:0.6'
+	implementation 'com.github.ZorTik:ContainrGUI:0.6.1'
 }
 ```
 </details>
@@ -30,7 +30,7 @@ You can also use Maven with JitPack as seen below.
 <dependency>
 	<groupId>com.github.ZorTik</groupId>
 		<artifactId>ContainrGUI</artifactId>
-	<version>0.6</version>
+	<version>0.6.1</version>
 </dependency>
 ```
 </details>
