@@ -14,7 +14,7 @@ GUI gui = Component.gui()
     .build();
 ```
 In the prepare() function, we'll assign our content to the GUI.<br>
-The function is executed **before the GUI is being rendered** to the player, so if we want to make future changes, we need to run **update()** function to **rerender** the content.
+_Note:_ The function is executed **before the GUI is being rendered** to the player, so if we want to make future changes, we need to run **update()** function to **rerender** the content.
 
 ### OOP way
 An alternative solution is creating the GUI using OOP interitance.
