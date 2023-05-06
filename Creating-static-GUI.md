@@ -112,6 +112,8 @@ GUI gui = Component.gui()
 
 ### Full server selector example
 ```java
+List<String> names = new ArrayList<>();
+
 GUI gui = Component.gui()
     .title("My cute GUI")
     .rows(6)
@@ -158,4 +160,6 @@ GUI gui = Component.gui()
         gui.setElement(50, new PagingArrowElement(serversContainer, false, "§a§lNext page"));
     })
     .build();
+
+gui.open(player);
 ```
