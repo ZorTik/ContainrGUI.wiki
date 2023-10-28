@@ -5,12 +5,13 @@ Then you can continue to next page.
 Add this project to your build path using Gradle with JitPack as represented below.
 ```
 repositories {
-	maven { url = 'https://jitpack.io' }
+    maven { url = 'https://jitpack.io' }
+    maven { url = 'https://repo.codemc.org/repository/maven-public/' }
 }
 ```
 ```
 dependencies {
-	implementation 'com.github.ZorTik:ContainrGUI:0.6.1'
+    implementation 'com.github.ZorTik:ContainrGUI:0.6.1'
 }
 ```
 </details>
@@ -20,17 +21,21 @@ dependencies {
 You can also use Maven with JitPack as seen below.
 ```
 <repositories>
-	<repository>
-		<id>jitpack.io</id>
-		<url>https://jitpack.io</url>
-	</repository>
+    <repository>
+	<id>jitpack.io</id>
+	<url>https://jitpack.io</url>
+    </repository>
+    <repository>
+	<id>CodeMC</id>
+        <url>https://repo.codemc.org/repository/maven-public/</url>
+    </repository>
 </repositories>
 ```
 ```
 <dependency>
-	<groupId>com.github.ZorTik</groupId>
-		<artifactId>ContainrGUI</artifactId>
-	<version>0.6.1</version>
+    <groupId>com.github.ZorTik</groupId>
+	<artifactId>ContainrGUI</artifactId>
+    <version>0.6.1</version>
 </dependency>
 ```
 </details>
