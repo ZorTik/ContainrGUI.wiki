@@ -35,4 +35,6 @@ You can also use Maven with JitPack as seen below.
 ```
 </details>
 
+>⚠️ If build does not work, try using lowercase ID like "com.github.zortik:containrgui:0.6.1"! ⚠️
+
 [Next Page: Basic Fundamentals](https://github.com/ZorTik/ContainrGUI/wiki/Basic-Fundamentals)
