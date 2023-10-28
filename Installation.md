@@ -3,13 +3,13 @@ Then you can continue to next page.
 <details><summary>Gradle</summary>
 
 Add this project to your build path using Gradle with JitPack as represented below.
-```
+```gradle
 repositories {
     maven { url = 'https://jitpack.io' }
     maven { url = 'https://repo.codemc.org/repository/maven-public/' }
 }
 ```
-```
+```gradle
 dependencies {
     implementation 'com.github.ZorTik:ContainrGUI:0.6.1'
 }
@@ -19,7 +19,7 @@ dependencies {
 <details><summary>Maven</summary>
 
 You can also use Maven with JitPack as seen below.
-```
+```xml
 <repositories>
     <repository>
 	<id>jitpack.io</id>
@@ -31,7 +31,7 @@ You can also use Maven with JitPack as seen below.
     </repository>
 </repositories>
 ```
-```
+```xml
 <dependency>
     <groupId>com.github.ZorTik</groupId>
 	<artifactId>ContainrGUI</artifactId>
