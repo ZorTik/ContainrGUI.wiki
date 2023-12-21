@@ -11,7 +11,7 @@ repositories {
 ```
 ```gradle
 dependencies {
-    implementation 'com.github.ZorTik:ContainrGUI:0.6.1'
+    implementation 'com.github.ZorTik:ContainrGUI:0.7-pre2'
 }
 ```
 </details>
@@ -35,11 +35,11 @@ You can also use Maven with JitPack as seen below.
 <dependency>
     <groupId>com.github.ZorTik</groupId>
 	<artifactId>ContainrGUI</artifactId>
-    <version>0.6.1</version>
+    <version>0.7-pre2</version>
 </dependency>
 ```
 </details>
 
->⚠️ If build does not work, try using lowercase ID like "com.github.zortik:containrgui:0.6.1"! ⚠️
+>⚠️ If build does not work, try using lowercase ID like "com.github.zortik:containrgui:0.7-pre2"! ⚠️
 
 [Next Page: Basic Fundamentals](https://github.com/ZorTik/ContainrGUI/wiki/Basic-Fundamentals)
