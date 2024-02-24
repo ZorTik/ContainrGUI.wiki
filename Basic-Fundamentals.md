@@ -11,7 +11,7 @@ Mostly it's just a object that renders item, but we have more ways of using elem
 1. Elements are **NOT** items
 2. Elements can render items
 3. Elements can be clicked
-4. Elements can push other elements even if they don't have item rendered
+4. Elements can push other elements and take space even if they don't have item rendered
 5. Elements can be moved or changed it's state (You don't have to know exact location)
 
 ![image](https://user-images.githubusercontent.com/67344817/227801042-d802459e-8c72-4370-956c-322796715746.png)
