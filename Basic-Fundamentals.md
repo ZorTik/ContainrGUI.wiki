@@ -1,13 +1,13 @@
-## Welcome! We're glad that you're interested in using Containr!<br>
+# Welcome! We're glad that you're interested in using Containr!<br>
 
 This page will teach you the basic **concepts** you will need when working with the library.<br>
 You will also find small snipets of code on this page, but please rather head to **next page** for **real use of the library**.
 
-### Element
+## Element
 An element is just a representation of object that can be clicked in the GUI.<br>
 Mostly it's just a object that renders item, but we have more ways of using elements, you can read about them later in this wiki.
 
-#### 5 Rules about elements:
+### 5 Rules about elements:
 1. Elements are **NOT** items
 2. Elements can render items
 3. Elements can be clicked
@@ -20,11 +20,11 @@ Mostly it's just a object that renders item, but we have more ways of using elem
 🟥 Element **without** currently rendered item
 
 
-### Container
+## Container
 A container is basically a space where you can put **elements** or other **containers**.<br>
 Our library has plenty of methods you can use for manipulating with container's content.
 
-#### You can:
+### You can:
 * Append content
 * Set content to specific slots
 * Move it's content
@@ -91,6 +91,6 @@ That's allright, because the content has been moved **outside of the view**!
 
 ![image](https://user-images.githubusercontent.com/67344817/227804300-506f8342-16f5-44ab-81d1-8174df2e1167.png)
 
-#### Interesting, right?
+### Interesting, right?
 Let's dig deeper and learn how to use the library!<br>
 [Preparing the library](https://github.com/ZorTik/ContainrGUI/wiki/Preparing-the-library)
