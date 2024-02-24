@@ -1,4 +1,4 @@
-# Welcome! We're glad that you're interested in using Containr!<br>
+## Welcome! I'm glad that you're interested in using Containr!<br>
 
 This page will teach you the basic **concepts** you will need when working with the library.<br>
 You will also find small snipets of code on this page, but please rather head to **next page** for **real use of the library**.
