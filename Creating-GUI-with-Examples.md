@@ -177,7 +177,9 @@ GUI gui = Component.gui()
             })
             .build());
 
-        PagedContainer serversContainer = Component.pagedContainer()
+        PagedContainer serversContainer;
+        // Paged container containing server elements
+        gui.setContainer(18, serversContainer = Component.pagedContainer()
             .size(6, 2)
             .init(container -> {
                   // Assign container content
@@ -196,8 +198,8 @@ GUI gui = Component.gui()
                           .build());
                   });
             })
-            .build();
-        gui.setContainer(18, serversContainer);
+            .build());
+        // Arrows manipulating with serversContainer
         gui.setElement(48, new PagingArrowElement(serversContainer, true, "§a§lPrevious page"));
         gui.setElement(50, new PagingArrowElement(serversContainer, false, "§a§lNext page"));
     })
