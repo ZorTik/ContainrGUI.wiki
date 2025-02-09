@@ -11,7 +11,7 @@ repositories {
 ```
 ```gradle
 dependencies {
-    implementation 'com.github.ZorTik:ContainrGUI:0.7-pre2'
+    implementation 'com.github.ZorTik:ContainrGUI:0.7-pre3'
 }
 ```
 </details>
